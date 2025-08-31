@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Arquivos de Cabeçalho">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Arquivo principal">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Fundamentos">
+      <UniqueIdentifier>{5f758a96-6107-430e-9126-b63489ceab90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Exercicios">
+      <UniqueIdentifier>{7a68c7fb-414f-4526-b9c0-0e0046b75c98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menus">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Decisao">
+      <UniqueIdentifier>{6b21107a-2e10-4015-a41e-60807a2c8fc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repeticao">
+      <UniqueIdentifier>{213b431a-03dc-4f7d-ad89-ae69c0f7f8cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Funcoes">
+      <UniqueIdentifier>{61a70e12-ec9b-4659-acde-5ff3b9b001c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ponteiros">
+      <UniqueIdentifier>{9963b2ac-4f35-4012-921e-66f425e07de3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Referencia">
+      <UniqueIdentifier>{6caca05e-6191-4e63-872c-c27c1ed663ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vetores e Array">
+      <UniqueIdentifier>{b1354045-e141-44f0-97b7-dd7c2ad29084}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Operacao Aritmetica de ponteiros">
+      <UniqueIdentifier>{860c2c7c-610b-476b-ad27-55add38bd020}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Orientado a Objetos">
+      <UniqueIdentifier>{34730b7a-7b43-422c-908b-638c1dc9143f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Struct">
+      <UniqueIdentifier>{1f5ce397-88d9-4da1-b848-063ef6e88003}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Arquivo principal</Filter>
+    </ClCompile>
+    <ClCompile Include="Exercicios.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Fundamentos.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Evariavel.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+    <ClCompile Include="variavel.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Tipos_de_dados.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Constantes.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Centralizando.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Cin.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Operadores_Aritmeticos.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Ecin.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+    <ClCompile Include="Operadore_Relacionais.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Algoritmo.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+    <ClCompile Include="Printf.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="Operadores_Logicos.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="IncrementoDecremento.cpp">
+      <Filter>Fundamentos</Filter>
+    </ClCompile>
+    <ClCompile Include="IFeElse.cpp">
+      <Filter>Decisao</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Decisao.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="IfelseComposto.cpp">
+      <Filter>Decisao</Filter>
+    </ClCompile>
+    <ClCompile Include="OperadorTernario.cpp">
+      <Filter>Decisao</Filter>
+    </ClCompile>
+    <ClCompile Include="Switch.cpp">
+      <Filter>Decisao</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Repeticao.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="While.cpp">
+      <Filter>Repeticao</Filter>
+    </ClCompile>
+    <ClCompile Include="Ewhile.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+    <ClCompile Include="do_while.cpp">
+      <Filter>Repeticao</Filter>
+    </ClCompile>
+    <ClCompile Include="For.cpp">
+      <Filter>Repeticao</Filter>
+    </ClCompile>
+    <ClCompile Include="Gerando_Numeros_Aleatorio.cpp">
+      <Filter>Repeticao</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Funcoes.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Introducao.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="Prototipos.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="Cast.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="VariavelGlobal.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="VariaveisEstaticas.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="Argumentos_Padroes_funcao.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="AdicionandoSom.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Ponteiros.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Conceito.cpp">
+      <Filter>Ponteiros</Filter>
+    </ClCompile>
+    <ClCompile Include="Manipulacao_arquivo_txt.cpp">
+      <Filter>Funcoes</Filter>
+    </ClCompile>
+    <ClCompile Include="Atribuindo_valor_ponteiro.cpp">
+      <Filter>Ponteiros</Filter>
+    </ClCompile>
+    <ClCompile Include="Atribuindo_Ponteiro_a_outro_ponteiro.cpp">
+      <Filter>Ponteiros</Filter>
+    </ClCompile>
+    <ClCompile Include="Ponteiro_void.cpp">
+      <Filter>Ponteiros</Filter>
+    </ClCompile>
+    <ClCompile Include="Exercicio_Ponteiro.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Referencia.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Conceito_Referencia.cpp">
+      <Filter>Referencia</Filter>
+    </ClCompile>
+    <ClCompile Include="Pratica.cpp">
+      <Filter>Referencia</Filter>
+    </ClCompile>
+    <ClCompile Include="Passagem_de_Argumentos_para_funcoes_de_valor.cpp">
+      <Filter>Referencia</Filter>
+    </ClCompile>
+    <ClCompile Include="Passagem_de_Argumento_por_Referencia.cpp">
+      <Filter>Referencia</Filter>
+    </ClCompile>
+    <ClCompile Include="Passagem_de_Argumentos_para_funcoes_por_ponteiros.cpp">
+      <Filter>Referencia</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Vetores_e_Array.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Conceito_Vetores_Array.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="Declarando_Array.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="Esoma_vetor.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+    <ClCompile Include="Busca_Vetores.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="Algoritmo_de_Ordenacao.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="Lista.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="Array_Para_Funções.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="Calculando_Tamanho_vetor.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="ArrayMultidimensional.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="foreach.cpp">
+      <Filter>Vetores e Array</Filter>
+    </ClCompile>
+    <ClCompile Include="Eforeach.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+    <ClCompile Include="Array_e_ponteiros.cpp">
+      <Filter>Operacao Aritmetica de ponteiros</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_OperacaoAritmetimetica_ponteiros.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Programacao_Orientada_A_Objetos.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Paradigma_da_Programacao_Estruturada.cpp">
+      <Filter>Orientado a Objetos</Filter>
+    </ClCompile>
+    <ClCompile Include="DeclarandoClasses.cpp">
+      <Filter>Orientado a Objetos</Filter>
+    </ClCompile>
+    <ClCompile Include="NotacaoFlecha.cpp">
+      <Filter>Orientado a Objetos</Filter>
+    </ClCompile>
+    <ClCompile Include="ContaBancaria.cpp">
+      <Filter>Orientado a Objetos</Filter>
+    </ClCompile>
+    <ClCompile Include="Heranca.cpp">
+      <Filter>Orientado a Objetos</Filter>
+    </ClCompile>
+    <ClCompile Include="Struct_conceito.cpp">
+      <Filter>Struct</Filter>
+    </ClCompile>
+    <ClCompile Include="Menu_Structs.cpp">
+      <Filter>Menus</Filter>
+    </ClCompile>
+    <ClCompile Include="Struct_Ponteiro.cpp">
+      <Filter>Struct</Filter>
+    </ClCompile>
+    <ClCompile Include="Cadastro_Livro.cpp">
+      <Filter>Struct</Filter>
+    </ClCompile>
+    <ClCompile Include="StructParaFuncao.cpp">
+      <Filter>Struct</Filter>
+    </ClCompile>
+    <ClCompile Include="StructAninhadas.cpp">
+      <Filter>Struct</Filter>
+    </ClCompile>
+    <ClCompile Include="ExibindoDataeHora.cpp">
+      <Filter>Struct</Filter>
+    </ClCompile>
+    <ClCompile Include="Elista.cpp">
+      <Filter>Exercicios</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Funcao.h">
+      <Filter>Arquivos de Cabeçalho</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

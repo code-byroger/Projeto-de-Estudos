@@ -1,0 +1,210 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ce83160a-38bd-47de-840b-7fa61532662c}</ProjectGuid>
+    <RootNamespace>CDobasicoaoavançado</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>Winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AdicionandoSom.cpp" />
+    <ClCompile Include="Algoritmo.cpp" />
+    <ClCompile Include="Algoritmo_de_Ordenacao.cpp" />
+    <ClCompile Include="Argumentos_Padroes_funcao.cpp" />
+    <ClCompile Include="ArrayMultidimensional.cpp" />
+    <ClCompile Include="Array_e_ponteiros.cpp" />
+    <ClCompile Include="Array_Para_Funções.cpp" />
+    <ClCompile Include="Atribuindo_Ponteiro_a_outro_ponteiro.cpp" />
+    <ClCompile Include="Atribuindo_valor_ponteiro.cpp" />
+    <ClCompile Include="Busca_Vetores.cpp" />
+    <ClCompile Include="Cadastro_Livro.cpp" />
+    <ClCompile Include="Calculando_Tamanho_vetor.cpp" />
+    <ClCompile Include="Cast.cpp" />
+    <ClCompile Include="Centralizando.cpp" />
+    <ClCompile Include="Cin.cpp" />
+    <ClCompile Include="Conceito.cpp" />
+    <ClCompile Include="Conceito_Referencia.cpp" />
+    <ClCompile Include="Conceito_Vetores_Array.cpp" />
+    <ClCompile Include="Constantes.cpp" />
+    <ClCompile Include="ContaBancaria.cpp" />
+    <ClCompile Include="DeclarandoClasses.cpp" />
+    <ClCompile Include="Declarando_Array.cpp" />
+    <ClCompile Include="do_while.cpp" />
+    <ClCompile Include="Ecin.cpp" />
+    <ClCompile Include="Eforeach.cpp" />
+    <ClCompile Include="Elista.cpp" />
+    <ClCompile Include="Esoma_vetor.cpp" />
+    <ClCompile Include="Evariavel.cpp" />
+    <ClCompile Include="Ewhile.cpp" />
+    <ClCompile Include="Exercicios.cpp" />
+    <ClCompile Include="Exercicio_Ponteiro.cpp" />
+    <ClCompile Include="ExibindoDataeHora.cpp" />
+    <ClCompile Include="For.cpp" />
+    <ClCompile Include="foreach.cpp" />
+    <ClCompile Include="Heranca.cpp" />
+    <ClCompile Include="Lista.cpp" />
+    <ClCompile Include="Manipulacao_arquivo_txt.cpp" />
+    <ClCompile Include="Menu_OperacaoAritmetimetica_ponteiros.cpp" />
+    <ClCompile Include="Menu_Structs.cpp" />
+    <ClCompile Include="Menu_Vetores_e_Array.cpp" />
+    <ClCompile Include="Menu_Funcoes.cpp" />
+    <ClCompile Include="Gerando_Numeros_Aleatorio.cpp" />
+    <ClCompile Include="IFeElse.cpp" />
+    <ClCompile Include="IfelseComposto.cpp" />
+    <ClCompile Include="IncrementoDecremento.cpp" />
+    <ClCompile Include="Introducao.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Menu_Decisao.cpp" />
+    <ClCompile Include="Menu_Fundamentos.cpp" />
+    <ClCompile Include="Menu_Ponteiros.cpp" />
+    <ClCompile Include="Menu_Referencia.cpp" />
+    <ClCompile Include="Menu_Repeticao.cpp" />
+    <ClCompile Include="NotacaoFlecha.cpp" />
+    <ClCompile Include="Operadores_Aritmeticos.cpp" />
+    <ClCompile Include="Operadores_Logicos.cpp" />
+    <ClCompile Include="Operadore_Relacionais.cpp" />
+    <ClCompile Include="OperadorTernario.cpp" />
+    <ClCompile Include="Paradigma_da_Programacao_Estruturada.cpp" />
+    <ClCompile Include="Passagem_de_Argumentos_para_funcoes_de_valor.cpp" />
+    <ClCompile Include="Passagem_de_Argumentos_para_funcoes_por_ponteiros.cpp" />
+    <ClCompile Include="Passagem_de_Argumento_por_Referencia.cpp" />
+    <ClCompile Include="Ponteiro_void.cpp" />
+    <ClCompile Include="Pratica.cpp" />
+    <ClCompile Include="Printf.cpp" />
+    <ClCompile Include="Programacao_Orientada_A_Objetos.cpp" />
+    <ClCompile Include="Prototipos.cpp" />
+    <ClCompile Include="StructAninhadas.cpp" />
+    <ClCompile Include="StructParaFuncao.cpp" />
+    <ClCompile Include="Struct_conceito.cpp" />
+    <ClCompile Include="Struct_Ponteiro.cpp" />
+    <ClCompile Include="Switch.cpp" />
+    <ClCompile Include="Tipos_de_dados.cpp" />
+    <ClCompile Include="VariaveisEstaticas.cpp" />
+    <ClCompile Include="variavel.cpp" />
+    <ClCompile Include="VariavelGlobal.cpp" />
+    <ClCompile Include="While.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Funcao.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
